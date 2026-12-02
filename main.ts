@@ -81,7 +81,7 @@ if(o==='&')return tt(a)+tt(b);
 const c=cp(a,b);
 return{'=':c===0,'<>':c!==0,'<':c<0,'>':c>0,'<=':c<=0,'>=':c>=0}[o];
 }
-let a=ev(x[2]),b=ev(x[3]);a=tn(a);b=tn(b);
+const a=tn(ev(x[2])),b=tn(ev(x[3]));
 let r;
 if(o==='/'){if(b===0)throw ED;r=a/b;}
 else if(o==='^'){
